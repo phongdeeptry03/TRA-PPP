@@ -69,6 +69,10 @@ export default function Home() {
     <>
       <section className="hero">
         <form className="wrap" onSubmit={search}>
+          <div className="brand">
+            <img className="brand-logo" src="/logo.png" alt="" width="44" height="44" />
+            <span className="brand-name">Việc Có</span>
+          </div>
           <h1>Tra cứu thưởng KPI</h1>
           <p className="lead">Nhập mã nhân viên (mã S) để xem điểm và thưởng của bạn.</p>
           <label htmlFor="sid">Mã nhân viên</label>
