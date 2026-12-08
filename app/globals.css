@@ -22,7 +22,8 @@ body {
   color: #fff;
   padding: calc(env(safe-area-inset-top, 0px) + 36px) 20px 72px;
 }
-.wrap, .main { max-width: 440px; margin: 0 auto; }
+.wrap { max-width: 440px; margin: 0 auto; }
+.main { max-width: 480px; margin: 0 auto; }
 h1 { font-size: 30px; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 8px; }
 .lead { margin: 0 0 26px; color: #cbd5ff; font-size: 15px; line-height: 1.55; }
 
