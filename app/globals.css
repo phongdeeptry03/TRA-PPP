@@ -1,7 +1,7 @@
 :root {
   --ink: #0f1b3d;
   --cobalt: #2340d8;
-  --yellow: #ffc83d;
+  --yellow: #f7a83c; /* cam của logo Việc Có */
   --bg: #edf0f7;
   --muted: #5b6683;
   --line: #c9d1e6;
@@ -17,16 +17,20 @@ body {
   min-height: 100vh;
 }
 
+/* Header */
 .hero {
   background: var(--cobalt);
   color: #fff;
-  padding: calc(env(safe-area-inset-top, 0px) + 36px) 20px 72px;
+  padding: calc(env(safe-area-inset-top, 0px) + 28px) 20px 72px;
 }
 .wrap { max-width: 440px; margin: 0 auto; }
-.main { max-width: 480px; margin: 0 auto; }
+.brand { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+.brand-logo { display: block; width: 44px; height: 44px; border-radius: 12px; }
+.brand-name { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; }
 h1 { font-size: 30px; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 8px; }
 .lead { margin: 0 0 26px; color: #cbd5ff; font-size: 15px; line-height: 1.55; }
 
+/* Form */
 label { display: block; font-size: 14px; font-weight: 600; margin: 0 0 8px; }
 .field {
   width: 100%; height: 60px; border: 0; border-radius: 14px; padding: 0 18px;
@@ -44,17 +48,21 @@ label { display: block; font-size: 14px; font-weight: 600; margin: 0 0 8px; }
 .btn:active { transform: translateY(1px); }
 .btn:disabled { opacity: 0.7; cursor: default; }
 
+/* Nội dung bên dưới header */
 .main {
-  margin-top: -40px;
+  max-width: 480px; margin: 0 auto;
   padding: 0 20px calc(env(safe-area-inset-bottom, 0px) + 32px);
 }
-.note { margin: 28px 4px 0; font-size: 13px; line-height: 1.5; color: var(--muted); text-align: center; }
+/* Chỉ thẻ kết quả và khung lỗi chồng lên mép khối xanh */
+.main > .label,
+.main > .error { margin-top: -40px; }
+.note { margin: 32px 4px 0; font-size: 13px; line-height: 1.5; color: var(--muted); text-align: center; }
 .error {
   background: #fff; border-radius: 14px; border-left: 5px solid var(--danger);
   padding: 16px 18px; font-size: 15px; line-height: 1.5; font-weight: 500;
 }
 
-/* Result: shipping-label card */
+/* Kết quả: nhãn kiện hàng */
 .label {
   position: relative; background: #fff; border-radius: 18px; padding: 24px 22px 20px;
   box-shadow: 0 10px 30px rgba(15, 27, 61, 0.14);
