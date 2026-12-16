@@ -67,7 +67,7 @@ export async function POST(req) {
   if (!matches.length) {
     return err(
       PIN_COL === null
-        ? "Không tìm thấy mã này. Kiểm tra lại mã S hoặc hỏi quản lý kho."
+        ? "Không tìm thấy mã này. Kiểm tra lại mã S hoặc bạn chưa đủ điều kiện được tính KPI"
         : "Mã nhân viên hoặc mã xác nhận chưa đúng.",
       404
     );
